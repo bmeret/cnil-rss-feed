@@ -7,6 +7,26 @@
     <description>Flux RSS personnalisé des actualités CNIL</description>
     <language>fr-FR</language>
     <item>
+      <title>Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques</title>
+      <link>https://cnil.fr/fr/retour-journee-rgpd-poitiers</link>
+      <guid isPermaLink="true">https://cnil.fr/fr/retour-journee-rgpd-poitiers</guid>
+      <enclosure url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-12/jrgpd-1.jpg.png?itok=vYPV0TgR" length="0" type="image/png"/>
+      <media:content url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-12/jrgpd-1.jpg.png?itok=vYPV0TgR" medium="image" type="image/png"/>
+      <media:thumbnail url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-12/jrgpd-1.jpg.png?itok=vYPV0TgR"/>
+      <image>
+        <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-12/jrgpd-1.jpg.png?itok=vYPV0TgR</url>
+      </image>
+      <description><![CDATA[Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux…]]></description>
+      <page>1</page>
+      <year>2026</year>
+      <month>12</month>
+      <category>Droits &amp; Libertés</category>
+      <theme>Particulier</theme>
+      <theme>Professionnel</theme>
+      <theme>Journées RGPD</theme>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 -0000</pubDate>
+    </item>
+    <item>
       <title>[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes</title>
       <link>https://cnil.fr/fr/air2026</link>
       <guid isPermaLink="true">https://cnil.fr/fr/air2026</guid>
@@ -121,7 +141,7 @@
         <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2024-09/consultation.png?itok=UEIH3IXL</url>
       </image>
       <description><![CDATA[Le 14 avril 2026, la CNIL a publié sa recommandation sur les pixels de suivi dans les courriels. Elle invite désormais les acteurs concernés, expéditeurs de messages et fournisseurs de solutions, à…]]></description>
-      <page>1</page>
+      <page>2</page>
       <year>2026</year>
       <month>11</month>
       <category>Autre</category>
@@ -141,7 +161,7 @@
         <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-11/logo_gpa_2026.png?itok=Zzr4ALLt</url>
       </image>
       <description><![CDATA[L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de 80 pays, a adopté cinq résolutions dont…]]></description>
-      <page>1</page>
+      <page>2</page>
       <year>2026</year>
       <month>11</month>
       <category>Droits &amp; Libertés</category>
@@ -10036,26 +10056,6 @@
       <theme>Professionnel</theme>
       <theme>Biométrie</theme>
       <pubDate>Thu, 23 Mar 2023 00:00:00 -0000</pubDate>
-    </item>
-    <item>
-      <title>Designs trompeurs, certification et transferts : les trois lignes directrices adoptées par le CEPD en février</title>
-      <link>https://cnil.fr/fr/designs-trompeurs-certification-et-transferts-les-trois-lignes-directrices-adoptees-par-le-cepd-en</link>
-      <guid isPermaLink="true">https://cnil.fr/fr/designs-trompeurs-certification-et-transferts-les-trois-lignes-directrices-adoptees-par-le-cepd-en</guid>
-      <enclosure url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/thumbnails/image/edpb_-_logo.png?itok=WQ6KJgi-" length="0" type="image/png"/>
-      <media:content url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/thumbnails/image/edpb_-_logo.png?itok=WQ6KJgi-" medium="image" type="image/png"/>
-      <media:thumbnail url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/thumbnails/image/edpb_-_logo.png?itok=WQ6KJgi-"/>
-      <image>
-        <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/thumbnails/image/edpb_-_logo.png?itok=WQ6KJgi-</url>
-      </image>
-      <description><![CDATA[Le 14 février 2023, le CEPD a adopté trois lignes directrices portant respectivement sur la certification comme outil de transfert, sur l’articulation entre le champ d’application du RGPD et les…]]></description>
-      <page>74</page>
-      <year>2023</year>
-      <month>3</month>
-      <category>Droits &amp; Libertés</category>
-      <theme>Particulier</theme>
-      <theme>Professionnel</theme>
-      <theme>CEPD</theme>
-      <pubDate>Wed, 22 Mar 2023 00:00:00 -0000</pubDate>
     </item>
   </channel>
 </rss>
