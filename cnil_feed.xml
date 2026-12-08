@@ -7,6 +7,26 @@
     <description>Flux RSS personnalisé des actualités CNIL</description>
     <language>fr-FR</language>
     <item>
+      <title>La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA</title>
+      <link>https://cnil.fr/fr/paname</link>
+      <guid isPermaLink="true">https://cnil.fr/fr/paname</guid>
+      <enclosure url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-12/logo_paname.png?itok=aXc-Xl4y" length="0" type="image/png"/>
+      <media:content url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-12/logo_paname.png?itok=aXc-Xl4y" medium="image" type="image/png"/>
+      <media:thumbnail url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-12/logo_paname.png?itok=aXc-Xl4y"/>
+      <image>
+        <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-12/logo_paname.png?itok=aXc-Xl4y</url>
+      </image>
+      <description><![CDATA[À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil…]]></description>
+      <page>1</page>
+      <year>2026</year>
+      <month>12</month>
+      <category>Intelligence Artificielle</category>
+      <theme>Particulier</theme>
+      <theme>Professionnel</theme>
+      <theme>Intelligence artificielle (IA)</theme>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+    </item>
+    <item>
       <title>Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques</title>
       <link>https://cnil.fr/fr/retour-journee-rgpd-poitiers</link>
       <guid isPermaLink="true">https://cnil.fr/fr/retour-journee-rgpd-poitiers</guid>
@@ -119,7 +139,7 @@
         <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-11/ia_dans_l_education.png?itok=-t7omVGI</url>
       </image>
       <description><![CDATA[En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL…]]></description>
-      <page>1</page>
+      <page>2</page>
       <year>2026</year>
       <month>11</month>
       <category>Intelligence Artificielle</category>
@@ -141,7 +161,7 @@
         <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2024-09/consultation.png?itok=UEIH3IXL</url>
       </image>
       <description><![CDATA[Le 14 avril 2026, la CNIL a publié sa recommandation sur les pixels de suivi dans les courriels. Elle invite désormais les acteurs concernés, expéditeurs de messages et fournisseurs de solutions, à…]]></description>
-      <page>1</page>
+      <page>2</page>
       <year>2026</year>
       <month>11</month>
       <category>Autre</category>
@@ -161,7 +181,7 @@
         <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-11/logo_gpa_2026.png?itok=Zzr4ALLt</url>
       </image>
       <description><![CDATA[L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de 80 pays, a adopté cinq résolutions dont…]]></description>
-      <page>1</page>
+      <page>2</page>
       <year>2026</year>
       <month>11</month>
       <category>Droits &amp; Libertés</category>
@@ -10036,26 +10056,6 @@
       <theme>Professionnel</theme>
       <theme>Coopération internationale</theme>
       <pubDate>Mon, 03 Apr 2023 00:00:00 -0000</pubDate>
-    </item>
-    <item>
-      <title>La CNIL publie son premier dossier thématique dédié à l’identité numérique</title>
-      <link>https://cnil.fr/fr/la-cnil-publie-son-premier-dossier-thematique-dedie-lidentite-numerique</link>
-      <guid isPermaLink="true">https://cnil.fr/fr/la-cnil-publie-son-premier-dossier-thematique-dedie-lidentite-numerique</guid>
-      <enclosure url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2023-03/Identite_numerique.png?itok=AUtTuv_u" length="0" type="image/png"/>
-      <media:content url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2023-03/Identite_numerique.png?itok=AUtTuv_u" medium="image" type="image/png"/>
-      <media:thumbnail url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2023-03/Identite_numerique.png?itok=AUtTuv_u"/>
-      <image>
-        <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2023-03/Identite_numerique.png?itok=AUtTuv_u</url>
-      </image>
-      <description><![CDATA[L’identité numérique comporte de nombreux enjeux, notamment pour la vie privée des personnes. Dans son premier « dossier thématique », un nouveau format de publication destiné à faire le…]]></description>
-      <page>73</page>
-      <year>2023</year>
-      <month>3</month>
-      <category>Droits &amp; Libertés</category>
-      <theme>Particulier</theme>
-      <theme>Professionnel</theme>
-      <theme>Biométrie</theme>
-      <pubDate>Thu, 23 Mar 2023 00:00:00 -0000</pubDate>
     </item>
   </channel>
 </rss>
