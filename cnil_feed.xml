@@ -7,6 +7,26 @@
     <description>Flux RSS personnalisé des actualités CNIL</description>
     <language>fr-FR</language>
     <item>
+      <title>Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)</title>
+      <link>https://cnil.fr/fr/mise-en-demeure-dgfip</link>
+      <guid isPermaLink="true">https://cnil.fr/fr/mise-en-demeure-dgfip</guid>
+      <enclosure url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2024-09/mise_en_demeure.png?itok=d1NslmHq" length="0" type="image/png"/>
+      <media:content url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2024-09/mise_en_demeure.png?itok=d1NslmHq" medium="image" type="image/png"/>
+      <media:thumbnail url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2024-09/mise_en_demeure.png?itok=d1NslmHq"/>
+      <image>
+        <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2024-09/mise_en_demeure.png?itok=d1NslmHq</url>
+      </image>
+      <description><![CDATA[Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la…]]></description>
+      <page>1</page>
+      <year>2026</year>
+      <month>12</month>
+      <category>Cybersécurité</category>
+      <theme>Particulier</theme>
+      <theme>Professionnel</theme>
+      <theme>Impots</theme>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 -0000</pubDate>
+    </item>
+    <item>
       <title>La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA</title>
       <link>https://cnil.fr/fr/paname</link>
       <guid isPermaLink="true">https://cnil.fr/fr/paname</guid>
@@ -119,7 +139,7 @@
         <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/2026-01/trophees_des_classes-2026.jpeg?itok=kPxlY2uM</url>
       </image>
       <description><![CDATA[Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est : « Comment je sécurise mes données…]]></description>
-      <page>1</page>
+      <page>2</page>
       <year>2026</year>
       <month>11</month>
       <category>Éducation</category>
@@ -10036,26 +10056,6 @@
       <theme>Professionnel</theme>
       <theme>Cybersécurité</theme>
       <pubDate>Thu, 06 Apr 2023 00:00:00 -0000</pubDate>
-    </item>
-    <item>
-      <title>La France ratifie la Convention 108+ du Conseil de l’Europe</title>
-      <link>https://cnil.fr/fr/la-france-ratifie-la-convention-108-du-conseil-de-leurope</link>
-      <guid isPermaLink="true">https://cnil.fr/fr/la-france-ratifie-la-convention-108-du-conseil-de-leurope</guid>
-      <enclosure url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/thumbnails/image/europe.jpg?itok=vn6zLHQH" length="0" type="image/jpeg"/>
-      <media:content url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/thumbnails/image/europe.jpg?itok=vn6zLHQH" medium="image" type="image/jpeg"/>
-      <media:thumbnail url="https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/thumbnails/image/europe.jpg?itok=vn6zLHQH"/>
-      <image>
-        <url>https://cnil.fr/sites/default/files/styles/contenu_generique_liste_visuel/public/thumbnails/image/europe.jpg?itok=vn6zLHQH</url>
-      </image>
-      <description><![CDATA[La France a ratifié le 27 mars 2023 le Protocole d’amendement (dit 108+) modernisant la Convention pour la protection des personnes à l’égard du traitement automatisé des données à caractère…]]></description>
-      <page>73</page>
-      <year>2023</year>
-      <month>4</month>
-      <category>Intelligence Artificielle</category>
-      <theme>Particulier</theme>
-      <theme>Professionnel</theme>
-      <theme>Coopération internationale</theme>
-      <pubDate>Mon, 03 Apr 2023 00:00:00 -0000</pubDate>
     </item>
   </channel>
 </rss>
